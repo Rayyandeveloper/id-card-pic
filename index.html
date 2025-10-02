@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <label for="name"><input type="text" id="name" maxlength="15"></label>
+        <label for="fname"><input type="text" id="fname" maxlength="15"></label>
+        <label for="class">
+            <input type="radio" name="Matric" id="Matric" value="Matric"></label>
+        <label for="class">
+            <input type="radio" name="Intermidiate" id="Intermidiate" value="Intermidiate"></label>
+
+            <label for="image"><input type="file" id="image"></label>
+            <img style="display: none;" height="60px" width="50px" src="" alt="" id="img">
+            
+            <input type="reset" value="Clear">
+            <!-- <button id="clear">Clear</button> -->
+    </form>
+    <button id="submit" onclick="submit()">Submit</button>
+        <div id="cards">
+            
+            
+            
+        </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
